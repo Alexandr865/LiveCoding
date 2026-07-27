@@ -12,11 +12,11 @@ RUN apk update && \
     curl \
     tar
 
-# Установка Allure CLI (оптимизированная)
-RUN curl -o allure-2.13.8.tgz -Ls https://apache.org && \
-    tar -zxvf allure-2.13.8.tgz -C /opt/ && \
-    ln -s /opt/allure-2.13.8/bin/allure /usr/bin/allure && \
-    rm allure-2.13.8.tgz
+# Установка Allure CLI (актуальная версия)
+RUN curl -o allure-2.24.0.tgz -Ls https://github.com/allure-framework/allure2/releases/download/2.24.0/allure-2.24.0.tgz && \
+    tar -zxvf allure-2.24.0.tgz -C /opt/ && \
+    ln -s /opt/allure-2.24.0/bin/allure /usr/bin/allure && \
+    rm allure-2.24.0.tgz
 
 WORKDIR /usr/workspace
 
