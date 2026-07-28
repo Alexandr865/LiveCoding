@@ -1,1 +1,1 @@
-[{"uid":"ec7e53c9a9a8cb11","name":"Change Profile name","time":{"start":1785176138278,"stop":1785176149427,"duration":11149},"status":"passed","severity":"critical"}]
+[{"uid":"5b98f1c2630df4f0","name":"Change Profile name","time":{"start":1785216049390,"stop":1785216065866,"duration":16476},"status":"broken","severity":"critical"}]

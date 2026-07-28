@@ -1,2 +1,2 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Mon Jul 27 18:15:38 GMT 2026","Mon Jul 27 18:15:49 GMT 2026","11149","tests","feature_profile_test","TestProfileFeature","","","Change Profile name",""
+"broken","Tue Jul 28 05:20:49 GMT 2026","Tue Jul 28 05:21:05 GMT 2026","16476","tests","feature_profile_test","TestProfileFeature","","","Change Profile name",""
